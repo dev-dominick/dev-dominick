@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="./assets/albano-github-hero.svg" width="100%" alt="Dominick Albano — Full-Stack Software Engineer" />
-</p>
+
 
 <p align="center">
   <strong>Full-Stack Software Engineer</strong><br />
-  React · TypeScript · Node.js · Java · Tauri
+  React · TypeScript · Node.js
 </p>
 
 <p align="center">
