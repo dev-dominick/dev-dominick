@@ -1,34 +1,59 @@
+# Dominick Albano
 
+**Software Engineer | Full-Stack Development & Backend Systems**
 
-<p align="center">
-  <strong>Full-Stack Software Engineer</strong><br />
-  React · TypeScript · Node.js
-</p>
+I build applications, backend systems, and developer tools with an emphasis on
+reliability, maintainability, and practical engineering.
 
-<p align="center">
-  <a href="https://dev-dominick.com"><b>Portfolio</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/dominick-albano"><b>LinkedIn</b></a>
-</p>
+My interests include concurrent systems, database-backed applications,
+automation, developer productivity, and AI-assisted software engineering.
 
----
+[LinkedIn](https://www.linkedin.com/in/dominick-albano/)
 
-## What I’ve worked on
+## Technical Focus
 
-At Comcast, I modernized legacy web applications with React and TypeScript, helped build shared frontend components used across multiple teams, worked across Node.js and Java services, improved middleware and authentication performance, and built customer-facing flows involving maps, subscriptions, and cancellations.
+- TypeScript, JavaScript, React, and Next.js
+- Node.js and backend API development
+- PostgreSQL and relational database design
+- Docker, Linux, and deployment workflows
+- Automated testing and continuous integration
 
-## What I’m building now
+## Application Development
 
-### Albano Coding Agent
+| Project | Description |
+| --- | --- |
+| [Weather Dashboard](https://github.com/dev-dominick/weather-app-nextjs) | Next.js and TypeScript weather application. |
+| [Progressive Web Text Editor](https://github.com/dev-dominick/textEditor) | Installable browser application with offline persistence. |
+| [Note Pad](https://github.com/dev-dominick/note-pad) | Express.js application for managing notes. |
 
-A private Tauri desktop development environment built around my actual workflow.
+## Backend and Database Engineering
 
-It brings code, terminal, Git, browser tooling, AI-assisted workflows, and remote compute into one application.
+| Project | Description |
+| --- | --- |
+| [Internet Retail Backend](https://github.com/dev-dominick/internet-retail-back-end) | Express API using Sequelize and MySQL. |
+| [Employee Database](https://github.com/dev-dominick/employee-database) | Command-line employee management application using Node.js and MySQL. |
 
-The part I’m most interested in is the boundary between the desktop app, external tools, and remote execution — making the workflow feel integrated without hiding what the system is doing.
+## Developer Tools and Learning Projects
 
----
+| Project | Description |
+| --- | --- |
+| [Auto README](https://github.com/dev-dominick/Auto-Readme) | Interactive command-line documentation generator. |
+| [Profile Generator](https://github.com/dev-dominick/Profile-Generator) | Role-based HTML team profile generator. |
+| [Password Generator](https://github.com/dev-dominick/password-generator) | JavaScript exercise for configurable password generation. |
 
-<p align="center">
-  <a href="https://dev-dominick.com">dev-dominick.com</a>
-</p>
+## Current Engineering Focus
+
+I am developing and maintaining projects involving background job processing,
+feature management, developer automation, and real-time applications.
+
+Public releases are prepared through code review, automated verification,
+security assessment, and architecture documentation.
+
+## Professional Experience
+
+Previously a Software Engineer II at Comcast, working on application
+modernization, shared frontend components, backend services, and
+customer-facing software.
+
+My public repositories represent selected independent engineering work,
+collaborative learning projects, and technical experiments.
