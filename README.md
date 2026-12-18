@@ -1,59 +1,47 @@
 # Dominick Albano
 
-**Software Engineer | Full-Stack Development & Backend Systems**
+**Software Engineer II | Full-Stack & Enterprise Applications**
 
-I build applications, backend systems, and developer tools with an emphasis on
-reliability, maintainability, and practical engineering.
+Former Comcast software engineer with approximately 2.5 years of enterprise development experience across Comcast and Brooksource. I build and maintain web applications, investigate production issues, and translate business requirements into reliable software.
 
-My interests include concurrent systems, database-backed applications,
-automation, developer productivity, and AI-assisted software engineering.
+I'm interested in Software Engineer II and full-stack opportunities, particularly in enterprise software, banking and financial technology.
 
-[LinkedIn](https://www.linkedin.com/in/dominick-albano/)
+[Portfolio](https://dev-dominick.com) · [LinkedIn](https://www.linkedin.com/in/dominick-albano/)
 
-## Technical Focus
+## Professional experience
 
-- TypeScript, JavaScript, React, and Next.js
-- Node.js and backend API development
-- PostgreSQL and relational database design
-- Docker, Linux, and deployment workflows
-- Automated testing and continuous integration
+At Comcast, I worked on Xfinity and Xumo products, including:
 
-## Application Development
+- React and TypeScript application modernization and reusable UI components.
+- Customer-facing installation and subscription workflows, API integration, and Google Maps.
+- Authentication, application troubleshooting, and cross-team resolution of production defects.
 
-| Project | Description |
+I began through Brooksource and converted to direct Comcast employment. My independent projects build on that experience with database-backed applications, testing and deployment.
+
+## Technical skills
+
+| Area | Technologies and practices |
 | --- | --- |
-| [Weather Dashboard](https://github.com/dev-dominick/weather-app-nextjs) | Next.js and TypeScript weather application. |
-| [Progressive Web Text Editor](https://github.com/dev-dominick/textEditor) | Installable browser application with offline persistence. |
-| [Note Pad](https://github.com/dev-dominick/note-pad) | Express.js application for managing notes. |
+| Frontend | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend & data | Node.js, REST APIs, PostgreSQL, SQL, relational database design |
+| Quality & operations | Git, Vitest, Playwright, CI/CD, Docker, Linux, application deployment |
 
-## Backend and Database Engineering
+## Selected engineering work
 
-| Project | Description |
+| Project | What it demonstrates |
 | --- | --- |
-| [Internet Retail Backend](https://github.com/dev-dominick/internet-retail-back-end) | Express API using Sequelize and MySQL. |
-| [Employee Database](https://github.com/dev-dominick/employee-database) | Command-line employee management application using Node.js and MySQL. |
+| [Professional portfolio](https://dev-dominick.com) | Full-stack Next.js application, PostgreSQL, responsive UI, automated testing and self-hosted deployment. Source code is currently private. |
+| [Atmos Weather](https://github.com/dev-dominick/weather-app-nextjs) | React and TypeScript, live API integration, query caching, runtime validation, responsive UI and browser testing. |
 
-## Developer Tools and Learning Projects
+## Learning and development
 
-| Project | Description |
-| --- | --- |
-| [Auto README](https://github.com/dev-dominick/Auto-Readme) | Interactive command-line documentation generator. |
-| [Profile Generator](https://github.com/dev-dominick/Profile-Generator) | Role-based HTML team profile generator. |
-| [Password Generator](https://github.com/dev-dominick/password-generator) | JavaScript exercise for configurable password generation. |
+Earlier projects from my full-stack development education remain public as a record of my progression:
 
-## Current Engineering Focus
+- [Internet Retail Backend](https://github.com/dev-dominick/internet-retail-back-end) and [Employee Database](https://github.com/dev-dominick/employee-database) — Node.js, SQL and database-backed applications.
+- [Progressive Web Text Editor](https://github.com/dev-dominick/textEditor), [Note Pad](https://github.com/dev-dominick/note-pad), and [Password Generator](https://github.com/dev-dominick/password-generator) — browser APIs, Express and JavaScript fundamentals.
+- [Auto README](https://github.com/dev-dominick/Auto-Readme) and [Profile Generator](https://github.com/dev-dominick/Profile-Generator) — command-line tooling.
 
-I am developing and maintaining projects involving background job processing,
-feature management, developer automation, and real-time applications.
+## Education
 
-Public releases are prepared through code review, automated verification,
-security assessment, and architecture documentation.
-
-## Professional Experience
-
-Previously a Software Engineer II at Comcast, working on application
-modernization, shared frontend components, backend services, and
-customer-facing software.
-
-My public repositories represent selected independent engineering work,
-collaborative learning projects, and technical experiments.
+- Rowan University — Bachelor's degree, 2022
+- University of Pennsylvania — Full-Stack Web Development Certificate, 2022
